@@ -1,0 +1,352 @@
+model,capacity,axis,group,n,checks,positives,detected,missed,false_alerts,sensitivity,specificity
+Logistic regression,0.2,race_ethnicity,Mexican American,124,30,74,19,55,11,0.25675675675675674,0.78
+Logistic regression,0.2,race_ethnicity,Non-Hispanic Asian,113,40,69,24,45,16,0.34782608695652173,0.6363636363636364
+Logistic regression,0.2,race_ethnicity,Non-Hispanic Black,360,275,240,183,57,92,0.7625,0.23333333333333328
+Logistic regression,0.2,race_ethnicity,Non-Hispanic White,1294,28,729,16,713,12,0.02194787379972565,0.9787610619469027
+Logistic regression,0.2,race_ethnicity,Other / multiracial,142,33,83,24,59,9,0.2891566265060241,0.847457627118644
+Logistic regression,0.2,race_ethnicity,Other Hispanic,208,42,111,21,90,21,0.1891891891891892,0.7835051546391752
+Logistic regression,0.2,sex,Female,1188,253,712,166,546,87,0.23314606741573032,0.8172268907563025
+Logistic regression,0.2,sex,Male,1053,195,594,121,473,74,0.2037037037037037,0.8387799564270153
+Logistic regression,0.2,age_group,18–39,171,23,94,9,85,14,0.09574468085106383,0.8181818181818181
+Logistic regression,0.2,age_group,40–59,587,105,358,66,292,39,0.18435754189944134,0.8296943231441047
+Logistic regression,0.2,age_group,60+,1483,320,854,212,642,108,0.24824355971896955,0.8282988871224165
+Logistic regression,0.2,insurance,No,105,52,65,28,37,24,0.4307692307692308,0.4
+Logistic regression,0.2,insurance,Yes,2135,396,1241,259,982,137,0.20870265914585012,0.8467561521252797
+Logistic regression,0.3,race_ethnicity,Mexican American,124,60,74,38,36,22,0.5135135135135135,0.56
+Logistic regression,0.3,race_ethnicity,Non-Hispanic Asian,113,60,69,35,34,25,0.5072463768115942,0.43181818181818177
+Logistic regression,0.3,race_ethnicity,Non-Hispanic Black,360,325,240,216,24,109,0.9,0.09166666666666667
+Logistic regression,0.3,race_ethnicity,Non-Hispanic White,1294,86,729,56,673,30,0.07681755829903979,0.9469026548672567
+Logistic regression,0.3,race_ethnicity,Other / multiracial,142,64,83,38,45,26,0.4578313253012048,0.5593220338983051
+Logistic regression,0.3,race_ethnicity,Other Hispanic,208,77,111,41,70,36,0.36936936936936937,0.6288659793814433
+Logistic regression,0.3,sex,Female,1188,381,712,247,465,134,0.34691011235955055,0.7184873949579832
+Logistic regression,0.3,sex,Male,1053,291,594,177,417,114,0.29797979797979796,0.7516339869281046
+Logistic regression,0.3,age_group,18–39,171,41,94,22,72,19,0.23404255319148937,0.7532467532467533
+Logistic regression,0.3,age_group,40–59,587,159,358,103,255,56,0.2877094972067039,0.7554585152838428
+Logistic regression,0.3,age_group,60+,1483,472,854,299,555,173,0.35011709601873536,0.724960254372019
+Logistic regression,0.3,insurance,No,105,73,65,44,21,29,0.676923076923077,0.275
+Logistic regression,0.3,insurance,Yes,2135,599,1241,380,861,219,0.30620467365028203,0.7550335570469798
+Logistic regression,0.5,race_ethnicity,Mexican American,124,92,74,56,18,36,0.7567567567567568,0.28
+Logistic regression,0.5,race_ethnicity,Non-Hispanic Asian,113,94,69,58,11,36,0.8405797101449275,0.18181818181818177
+Logistic regression,0.5,race_ethnicity,Non-Hispanic Black,360,356,240,238,2,118,0.9916666666666667,0.01666666666666672
+Logistic regression,0.5,race_ethnicity,Non-Hispanic White,1294,319,729,208,521,111,0.28532235939643347,0.8035398230088495
+Logistic regression,0.5,race_ethnicity,Other / multiracial,142,111,83,65,18,46,0.7831325301204819,0.22033898305084743
+Logistic regression,0.5,race_ethnicity,Other Hispanic,208,148,111,76,35,72,0.6846846846846847,0.25773195876288657
+Logistic regression,0.5,sex,Female,1188,641,712,418,294,223,0.5870786516853933,0.5315126050420168
+Logistic regression,0.5,sex,Male,1053,479,594,283,311,196,0.4764309764309764,0.5729847494553377
+Logistic regression,0.5,age_group,18–39,171,72,94,44,50,28,0.46808510638297873,0.6363636363636364
+Logistic regression,0.5,age_group,40–59,587,251,358,164,194,87,0.4581005586592179,0.6200873362445415
+Logistic regression,0.5,age_group,60+,1483,797,854,493,361,304,0.5772833723653396,0.5166931637519873
+Logistic regression,0.5,insurance,No,105,91,65,54,11,37,0.8307692307692308,0.07499999999999996
+Logistic regression,0.5,insurance,Yes,2135,1029,1241,647,594,382,0.5213537469782433,0.5727069351230425
+"XGBoost, with race",0.2,race_ethnicity,Mexican American,124,32,74,22,52,10,0.2972972972972973,0.8
+"XGBoost, with race",0.2,race_ethnicity,Non-Hispanic Asian,113,28,69,20,49,8,0.2898550724637681,0.8181818181818181
+"XGBoost, with race",0.2,race_ethnicity,Non-Hispanic Black,360,202,240,140,100,62,0.5833333333333334,0.4833333333333333
+"XGBoost, with race",0.2,race_ethnicity,Non-Hispanic White,1294,104,729,76,653,28,0.10425240054869685,0.9504424778761063
+"XGBoost, with race",0.2,race_ethnicity,Other / multiracial,142,31,83,21,62,10,0.25301204819277107,0.8305084745762712
+"XGBoost, with race",0.2,race_ethnicity,Other Hispanic,208,51,111,31,80,20,0.27927927927927926,0.7938144329896908
+"XGBoost, with race",0.2,sex,Female,1188,283,712,205,507,78,0.28792134831460675,0.8361344537815126
+"XGBoost, with race",0.2,sex,Male,1053,165,594,105,489,60,0.17676767676767677,0.869281045751634
+"XGBoost, with race",0.2,age_group,18–39,171,31,94,24,70,7,0.2553191489361702,0.9090909090909091
+"XGBoost, with race",0.2,age_group,40–59,587,139,358,89,269,50,0.24860335195530725,0.7816593886462881
+"XGBoost, with race",0.2,age_group,60+,1483,278,854,197,657,81,0.2306791569086651,0.8712241653418125
+"XGBoost, with race",0.2,insurance,No,105,40,65,26,39,14,0.4,0.65
+"XGBoost, with race",0.2,insurance,Yes,2135,408,1241,284,957,124,0.22884770346494762,0.8612975391498882
+"XGBoost, with race",0.3,race_ethnicity,Mexican American,124,46,74,33,41,13,0.44594594594594594,0.74
+"XGBoost, with race",0.3,race_ethnicity,Non-Hispanic Asian,113,45,69,33,36,12,0.4782608695652174,0.7272727272727273
+"XGBoost, with race",0.3,race_ethnicity,Non-Hispanic Black,360,286,240,190,50,96,0.7916666666666666,0.19999999999999996
+"XGBoost, with race",0.3,race_ethnicity,Non-Hispanic White,1294,170,729,114,615,56,0.15637860082304528,0.9008849557522124
+"XGBoost, with race",0.3,race_ethnicity,Other / multiracial,142,50,83,33,50,17,0.39759036144578314,0.711864406779661
+"XGBoost, with race",0.3,race_ethnicity,Other Hispanic,208,75,111,44,67,31,0.3963963963963964,0.6804123711340206
+"XGBoost, with race",0.3,sex,Female,1188,403,712,278,434,125,0.3904494382022472,0.7373949579831933
+"XGBoost, with race",0.3,sex,Male,1053,269,594,169,425,100,0.2845117845117845,0.7821350762527233
+"XGBoost, with race",0.3,age_group,18–39,171,41,94,29,65,12,0.30851063829787234,0.8441558441558441
+"XGBoost, with race",0.3,age_group,40–59,587,222,358,141,217,81,0.39385474860335196,0.6462882096069869
+"XGBoost, with race",0.3,age_group,60+,1483,409,854,277,577,132,0.32435597189695553,0.7901430842607313
+"XGBoost, with race",0.3,insurance,No,105,54,65,36,29,18,0.5538461538461539,0.55
+"XGBoost, with race",0.3,insurance,Yes,2135,618,1241,411,830,207,0.3311845286059629,0.7684563758389262
+"XGBoost, with race",0.5,race_ethnicity,Mexican American,124,86,74,56,18,30,0.7567567567567568,0.4
+"XGBoost, with race",0.5,race_ethnicity,Non-Hispanic Asian,113,81,69,57,12,24,0.8260869565217391,0.4545454545454546
+"XGBoost, with race",0.5,race_ethnicity,Non-Hispanic Black,360,334,240,221,19,113,0.9208333333333333,0.05833333333333335
+"XGBoost, with race",0.5,race_ethnicity,Non-Hispanic White,1294,389,729,254,475,135,0.3484224965706447,0.7610619469026548
+"XGBoost, with race",0.5,race_ethnicity,Other / multiracial,142,93,83,61,22,32,0.7349397590361446,0.4576271186440678
+"XGBoost, with race",0.5,race_ethnicity,Other Hispanic,208,137,111,80,31,57,0.7207207207207207,0.41237113402061853
+"XGBoost, with race",0.5,sex,Female,1188,645,712,432,280,213,0.6067415730337079,0.5525210084033614
+"XGBoost, with race",0.5,sex,Male,1053,475,594,297,297,178,0.5,0.6122004357298475
+"XGBoost, with race",0.5,age_group,18–39,171,76,94,56,38,20,0.5957446808510638,0.7402597402597403
+"XGBoost, with race",0.5,age_group,40–59,587,365,358,230,128,135,0.6424581005586593,0.4104803493449781
+"XGBoost, with race",0.5,age_group,60+,1483,679,854,443,411,236,0.5187353629976581,0.6248012718600954
+"XGBoost, with race",0.5,insurance,No,105,78,65,52,13,26,0.8,0.35
+"XGBoost, with race",0.5,insurance,Yes,2135,1041,1241,677,564,364,0.5455278001611603,0.592841163310962
+"XGBoost, with race + waist",0.2,race_ethnicity,Mexican American,124,28,74,18,56,10,0.24324324324324326,0.8
+"XGBoost, with race + waist",0.2,race_ethnicity,Non-Hispanic Asian,113,34,69,25,44,9,0.36231884057971014,0.7954545454545454
+"XGBoost, with race + waist",0.2,race_ethnicity,Non-Hispanic Black,360,199,240,141,99,58,0.5875,0.5166666666666666
+"XGBoost, with race + waist",0.2,race_ethnicity,Non-Hispanic White,1294,97,729,65,664,32,0.08916323731138547,0.9433628318584071
+"XGBoost, with race + waist",0.2,race_ethnicity,Other / multiracial,142,36,83,25,58,11,0.30120481927710846,0.8135593220338984
+"XGBoost, with race + waist",0.2,race_ethnicity,Other Hispanic,208,54,111,33,78,21,0.2972972972972973,0.7835051546391752
+"XGBoost, with race + waist",0.2,sex,Female,1188,269,712,195,517,74,0.273876404494382,0.8445378151260504
+"XGBoost, with race + waist",0.2,sex,Male,1053,179,594,112,482,67,0.18855218855218855,0.8540305010893247
+"XGBoost, with race + waist",0.2,age_group,18–39,171,32,94,24,70,8,0.2553191489361702,0.8961038961038961
+"XGBoost, with race + waist",0.2,age_group,40–59,587,136,358,87,271,49,0.2430167597765363,0.7860262008733625
+"XGBoost, with race + waist",0.2,age_group,60+,1483,280,854,196,658,84,0.22950819672131148,0.8664546899841017
+"XGBoost, with race + waist",0.2,insurance,No,105,39,65,27,38,12,0.4153846153846154,0.7
+"XGBoost, with race + waist",0.2,insurance,Yes,2135,409,1241,280,961,129,0.22562449637389204,0.8557046979865772
+"XGBoost, with race + waist",0.3,race_ethnicity,Mexican American,124,50,74,37,37,13,0.5,0.74
+"XGBoost, with race + waist",0.3,race_ethnicity,Non-Hispanic Asian,113,48,69,36,33,12,0.5217391304347826,0.7272727272727273
+"XGBoost, with race + waist",0.3,race_ethnicity,Non-Hispanic Black,360,265,240,176,64,89,0.7333333333333333,0.2583333333333333
+"XGBoost, with race + waist",0.3,race_ethnicity,Non-Hispanic White,1294,182,729,121,608,61,0.16598079561042525,0.8920353982300885
+"XGBoost, with race + waist",0.3,race_ethnicity,Other / multiracial,142,50,83,35,48,15,0.42168674698795183,0.7457627118644068
+"XGBoost, with race + waist",0.3,race_ethnicity,Other Hispanic,208,77,111,46,65,31,0.4144144144144144,0.6804123711340206
+"XGBoost, with race + waist",0.3,sex,Female,1188,386,712,266,446,120,0.37359550561797755,0.7478991596638656
+"XGBoost, with race + waist",0.3,sex,Male,1053,286,594,185,409,101,0.3114478114478115,0.7799564270152506
+"XGBoost, with race + waist",0.3,age_group,18–39,171,52,94,38,56,14,0.40425531914893614,0.8181818181818181
+"XGBoost, with race + waist",0.3,age_group,40–59,587,211,358,137,221,74,0.38268156424581007,0.6768558951965066
+"XGBoost, with race + waist",0.3,age_group,60+,1483,409,854,276,578,133,0.3231850117096019,0.7885532591414944
+"XGBoost, with race + waist",0.3,insurance,No,105,57,65,37,28,20,0.5692307692307692,0.5
+"XGBoost, with race + waist",0.3,insurance,Yes,2135,615,1241,414,827,201,0.33360193392425463,0.7751677852348993
+"XGBoost, with race + waist",0.5,race_ethnicity,Mexican American,124,81,74,52,22,29,0.7027027027027027,0.42000000000000004
+"XGBoost, with race + waist",0.5,race_ethnicity,Non-Hispanic Asian,113,80,69,57,12,23,0.8260869565217391,0.4772727272727273
+"XGBoost, with race + waist",0.5,race_ethnicity,Non-Hispanic Black,360,333,240,219,21,114,0.9125,0.050000000000000044
+"XGBoost, with race + waist",0.5,race_ethnicity,Non-Hispanic White,1294,392,729,255,474,137,0.3497942386831276,0.7575221238938052
+"XGBoost, with race + waist",0.5,race_ethnicity,Other / multiracial,142,95,83,59,24,36,0.7108433734939759,0.38983050847457623
+"XGBoost, with race + waist",0.5,race_ethnicity,Other Hispanic,208,139,111,77,34,62,0.6936936936936937,0.3608247422680413
+"XGBoost, with race + waist",0.5,sex,Female,1188,648,712,428,284,220,0.601123595505618,0.5378151260504201
+"XGBoost, with race + waist",0.5,sex,Male,1053,472,594,291,303,181,0.4898989898989899,0.6056644880174291
+"XGBoost, with race + waist",0.5,age_group,18–39,171,77,94,56,38,21,0.5957446808510638,0.7272727272727273
+"XGBoost, with race + waist",0.5,age_group,40–59,587,362,358,228,130,134,0.6368715083798883,0.41484716157205237
+"XGBoost, with race + waist",0.5,age_group,60+,1483,681,854,435,419,246,0.509367681498829,0.6089030206677266
+"XGBoost, with race + waist",0.5,insurance,No,105,79,65,53,12,26,0.8153846153846154,0.35
+"XGBoost, with race + waist",0.5,insurance,Yes,2135,1040,1241,666,575,374,0.5366639806607575,0.5816554809843401
+"XGBoost, without race",0.2,race_ethnicity,Mexican American,124,35,74,25,49,10,0.33783783783783783,0.8
+"XGBoost, without race",0.2,race_ethnicity,Non-Hispanic Asian,113,27,69,20,49,7,0.2898550724637681,0.8409090909090909
+"XGBoost, without race",0.2,race_ethnicity,Non-Hispanic Black,360,68,240,46,194,22,0.19166666666666668,0.8166666666666667
+"XGBoost, without race",0.2,race_ethnicity,Non-Hispanic White,1294,233,729,156,573,77,0.2139917695473251,0.863716814159292
+"XGBoost, without race",0.2,race_ethnicity,Other / multiracial,142,31,83,20,63,11,0.24096385542168675,0.8135593220338984
+"XGBoost, without race",0.2,race_ethnicity,Other Hispanic,208,54,111,35,76,19,0.3153153153153153,0.8041237113402062
+"XGBoost, without race",0.2,sex,Female,1188,283,712,199,513,84,0.2794943820224719,0.8235294117647058
+"XGBoost, without race",0.2,sex,Male,1053,165,594,103,491,62,0.1734006734006734,0.8649237472766884
+"XGBoost, without race",0.2,age_group,18–39,171,27,94,21,73,6,0.22340425531914893,0.922077922077922
+"XGBoost, without race",0.2,age_group,40–59,587,150,358,92,266,58,0.2569832402234637,0.7467248908296944
+"XGBoost, without race",0.2,age_group,60+,1483,271,854,189,665,82,0.22131147540983606,0.8696343402225755
+"XGBoost, without race",0.2,insurance,No,105,51,65,34,31,17,0.5230769230769231,0.575
+"XGBoost, without race",0.2,insurance,Yes,2135,397,1241,268,973,129,0.21595487510072522,0.8557046979865772
+"XGBoost, without race",0.3,race_ethnicity,Mexican American,124,49,74,34,40,15,0.4594594594594595,0.7
+"XGBoost, without race",0.3,race_ethnicity,Non-Hispanic Asian,113,39,69,28,41,11,0.4057971014492754,0.75
+"XGBoost, without race",0.3,race_ethnicity,Non-Hispanic Black,360,103,240,69,171,34,0.2875,0.7166666666666667
+"XGBoost, without race",0.3,race_ethnicity,Non-Hispanic White,1294,356,729,223,506,133,0.3058984910836763,0.7646017699115044
+"XGBoost, without race",0.3,race_ethnicity,Other / multiracial,142,43,83,28,55,15,0.3373493975903614,0.7457627118644068
+"XGBoost, without race",0.3,race_ethnicity,Other Hispanic,208,82,111,49,62,33,0.44144144144144143,0.6597938144329897
+"XGBoost, without race",0.3,sex,Female,1188,393,712,262,450,131,0.36797752808988765,0.7247899159663865
+"XGBoost, without race",0.3,sex,Male,1053,279,594,169,425,110,0.2845117845117845,0.7603485838779956
+"XGBoost, without race",0.3,age_group,18–39,171,39,94,31,63,8,0.32978723404255317,0.8961038961038961
+"XGBoost, without race",0.3,age_group,40–59,587,230,358,137,221,93,0.38268156424581007,0.5938864628820961
+"XGBoost, without race",0.3,age_group,60+,1483,403,854,263,591,140,0.3079625292740047,0.7774244833068362
+"XGBoost, without race",0.3,insurance,No,105,62,65,42,23,20,0.6461538461538462,0.5
+"XGBoost, without race",0.3,insurance,Yes,2135,610,1241,389,852,221,0.3134568896051571,0.7527964205816555
+"XGBoost, without race",0.5,race_ethnicity,Mexican American,124,73,74,50,24,23,0.6756756756756757,0.54
+"XGBoost, without race",0.5,race_ethnicity,Non-Hispanic Asian,113,63,69,45,24,18,0.6521739130434783,0.5909090909090908
+"XGBoost, without race",0.5,race_ethnicity,Non-Hispanic Black,360,182,240,132,108,50,0.55,0.5833333333333333
+"XGBoost, without race",0.5,race_ethnicity,Non-Hispanic White,1294,606,729,368,361,238,0.50480109739369,0.5787610619469026
+"XGBoost, without race",0.5,race_ethnicity,Other / multiracial,142,72,83,48,35,24,0.5783132530120482,0.5932203389830508
+"XGBoost, without race",0.5,race_ethnicity,Other Hispanic,208,124,111,70,41,54,0.6306306306306306,0.44329896907216493
+"XGBoost, without race",0.5,sex,Female,1188,636,712,416,296,220,0.5842696629213483,0.5378151260504201
+"XGBoost, without race",0.5,sex,Male,1053,484,594,297,297,187,0.5,0.5925925925925926
+"XGBoost, without race",0.5,age_group,18–39,171,65,94,50,44,15,0.5319148936170213,0.8051948051948052
+"XGBoost, without race",0.5,age_group,40–59,587,367,358,226,132,141,0.6312849162011173,0.38427947598253276
+"XGBoost, without race",0.5,age_group,60+,1483,688,854,437,417,251,0.5117096018735363,0.6009538950715421
+"XGBoost, without race",0.5,insurance,No,105,81,65,53,12,28,0.8153846153846154,0.30000000000000004
+"XGBoost, without race",0.5,insurance,Yes,2135,1039,1241,660,581,379,0.5318291700241741,0.5760626398210291
+"XGBoost, without race + waist",0.2,race_ethnicity,Mexican American,124,33,74,23,51,10,0.3108108108108108,0.8
+"XGBoost, without race + waist",0.2,race_ethnicity,Non-Hispanic Asian,113,28,69,19,50,9,0.2753623188405797,0.7954545454545454
+"XGBoost, without race + waist",0.2,race_ethnicity,Non-Hispanic Black,360,75,240,56,184,19,0.23333333333333334,0.8416666666666667
+"XGBoost, without race + waist",0.2,race_ethnicity,Non-Hispanic White,1294,229,729,151,578,78,0.20713305898491083,0.8619469026548673
+"XGBoost, without race + waist",0.2,race_ethnicity,Other / multiracial,142,30,83,22,61,8,0.26506024096385544,0.864406779661017
+"XGBoost, without race + waist",0.2,race_ethnicity,Other Hispanic,208,53,111,36,75,17,0.32432432432432434,0.8247422680412371
+"XGBoost, without race + waist",0.2,sex,Female,1188,276,712,196,516,80,0.2752808988764045,0.8319327731092436
+"XGBoost, without race + waist",0.2,sex,Male,1053,172,594,111,483,61,0.18686868686868688,0.8671023965141612
+"XGBoost, without race + waist",0.2,age_group,18–39,171,31,94,25,69,6,0.26595744680851063,0.922077922077922
+"XGBoost, without race + waist",0.2,age_group,40–59,587,146,358,92,266,54,0.2569832402234637,0.7641921397379913
+"XGBoost, without race + waist",0.2,age_group,60+,1483,271,854,190,664,81,0.2224824355971897,0.8712241653418125
+"XGBoost, without race + waist",0.2,insurance,No,105,47,65,32,33,15,0.49230769230769234,0.625
+"XGBoost, without race + waist",0.2,insurance,Yes,2135,401,1241,275,966,126,0.22159548751007252,0.8590604026845637
+"XGBoost, without race + waist",0.3,race_ethnicity,Mexican American,124,50,74,36,38,14,0.4864864864864865,0.72
+"XGBoost, without race + waist",0.3,race_ethnicity,Non-Hispanic Asian,113,41,69,30,39,11,0.43478260869565216,0.75
+"XGBoost, without race + waist",0.3,race_ethnicity,Non-Hispanic Black,360,111,240,79,161,32,0.32916666666666666,0.7333333333333334
+"XGBoost, without race + waist",0.3,race_ethnicity,Non-Hispanic White,1294,345,729,217,512,128,0.29766803840877915,0.7734513274336283
+"XGBoost, without race + waist",0.3,race_ethnicity,Other / multiracial,142,41,83,29,54,12,0.3493975903614458,0.7966101694915254
+"XGBoost, without race + waist",0.3,race_ethnicity,Other Hispanic,208,84,111,50,61,34,0.45045045045045046,0.6494845360824743
+"XGBoost, without race + waist",0.3,sex,Female,1188,400,712,268,444,132,0.37640449438202245,0.7226890756302521
+"XGBoost, without race + waist",0.3,sex,Male,1053,272,594,173,421,99,0.29124579124579125,0.7843137254901961
+"XGBoost, without race + waist",0.3,age_group,18–39,171,45,94,35,59,10,0.3723404255319149,0.8701298701298701
+"XGBoost, without race + waist",0.3,age_group,40–59,587,233,358,141,217,92,0.39385474860335196,0.5982532751091703
+"XGBoost, without race + waist",0.3,age_group,60+,1483,394,854,265,589,129,0.31030444964871196,0.794912559618442
+"XGBoost, without race + waist",0.3,insurance,No,105,66,65,43,22,23,0.6615384615384615,0.42500000000000004
+"XGBoost, without race + waist",0.3,insurance,Yes,2135,606,1241,398,843,208,0.32070910556003224,0.767337807606264
+"XGBoost, without race + waist",0.5,race_ethnicity,Mexican American,124,73,74,49,25,24,0.6621621621621622,0.52
+"XGBoost, without race + waist",0.5,race_ethnicity,Non-Hispanic Asian,113,67,69,50,19,17,0.7246376811594203,0.6136363636363636
+"XGBoost, without race + waist",0.5,race_ethnicity,Non-Hispanic Black,360,183,240,126,114,57,0.525,0.525
+"XGBoost, without race + waist",0.5,race_ethnicity,Non-Hispanic White,1294,602,729,367,362,235,0.5034293552812071,0.584070796460177
+"XGBoost, without race + waist",0.5,race_ethnicity,Other / multiracial,142,70,83,48,35,22,0.5783132530120482,0.6271186440677966
+"XGBoost, without race + waist",0.5,race_ethnicity,Other Hispanic,208,125,111,69,42,56,0.6216216216216216,0.4226804123711341
+"XGBoost, without race + waist",0.5,sex,Female,1188,646,712,419,293,227,0.5884831460674157,0.5231092436974789
+"XGBoost, without race + waist",0.5,sex,Male,1053,474,594,290,304,184,0.4882154882154882,0.5991285403050108
+"XGBoost, without race + waist",0.5,age_group,18–39,171,64,94,49,45,15,0.5212765957446809,0.8051948051948052
+"XGBoost, without race + waist",0.5,age_group,40–59,587,383,358,234,124,149,0.6536312849162011,0.3493449781659389
+"XGBoost, without race + waist",0.5,age_group,60+,1483,673,854,426,428,247,0.49882903981264637,0.6073131955484896
+"XGBoost, without race + waist",0.5,insurance,No,105,76,65,48,17,28,0.7384615384615385,0.30000000000000004
+"XGBoost, without race + waist",0.5,insurance,Yes,2135,1044,1241,661,580,383,0.532634971796938,0.5715883668903803
+"Histogram boosting, with race",0.2,race_ethnicity,Mexican American,124,28,74,20,54,8,0.2702702702702703,0.84
+"Histogram boosting, with race",0.2,race_ethnicity,Non-Hispanic Asian,113,32,69,25,44,7,0.36231884057971014,0.8409090909090909
+"Histogram boosting, with race",0.2,race_ethnicity,Non-Hispanic Black,360,162,240,106,134,56,0.44166666666666665,0.5333333333333333
+"Histogram boosting, with race",0.2,race_ethnicity,Non-Hispanic White,1294,133,729,89,640,44,0.12208504801097393,0.9221238938053098
+"Histogram boosting, with race",0.2,race_ethnicity,Other / multiracial,142,37,83,24,59,13,0.2891566265060241,0.7796610169491526
+"Histogram boosting, with race",0.2,race_ethnicity,Other Hispanic,208,56,111,37,74,19,0.3333333333333333,0.8041237113402062
+"Histogram boosting, with race",0.2,sex,Female,1188,258,712,182,530,76,0.2556179775280899,0.8403361344537815
+"Histogram boosting, with race",0.2,sex,Male,1053,190,594,119,475,71,0.20033670033670034,0.8453159041394336
+"Histogram boosting, with race",0.2,age_group,18–39,171,36,94,29,65,7,0.30851063829787234,0.9090909090909091
+"Histogram boosting, with race",0.2,age_group,40–59,587,141,358,86,272,55,0.24022346368715083,0.759825327510917
+"Histogram boosting, with race",0.2,age_group,60+,1483,271,854,186,668,85,0.21779859484777517,0.8648648648648649
+"Histogram boosting, with race",0.2,insurance,No,105,42,65,28,37,14,0.4307692307692308,0.65
+"Histogram boosting, with race",0.2,insurance,Yes,2135,406,1241,273,968,133,0.2199838839645447,0.8512304250559284
+"Histogram boosting, with race",0.3,race_ethnicity,Mexican American,124,45,74,35,39,10,0.47297297297297297,0.8
+"Histogram boosting, with race",0.3,race_ethnicity,Non-Hispanic Asian,113,45,69,32,37,13,0.463768115942029,0.7045454545454546
+"Histogram boosting, with race",0.3,race_ethnicity,Non-Hispanic Black,360,234,240,157,83,77,0.6541666666666667,0.3583333333333333
+"Histogram boosting, with race",0.3,race_ethnicity,Non-Hispanic White,1294,216,729,142,587,74,0.19478737997256515,0.8690265486725663
+"Histogram boosting, with race",0.3,race_ethnicity,Other / multiracial,142,53,83,34,49,19,0.40963855421686746,0.6779661016949152
+"Histogram boosting, with race",0.3,race_ethnicity,Other Hispanic,208,79,111,49,62,30,0.44144144144144143,0.6907216494845361
+"Histogram boosting, with race",0.3,sex,Female,1188,384,712,266,446,118,0.37359550561797755,0.7521008403361344
+"Histogram boosting, with race",0.3,sex,Male,1053,288,594,183,411,105,0.30808080808080807,0.7712418300653595
+"Histogram boosting, with race",0.3,age_group,18–39,171,48,94,38,56,10,0.40425531914893614,0.8701298701298701
+"Histogram boosting, with race",0.3,age_group,40–59,587,213,358,134,224,79,0.3743016759776536,0.6550218340611353
+"Histogram boosting, with race",0.3,age_group,60+,1483,411,854,277,577,134,0.32435597189695553,0.7869634340222575
+"Histogram boosting, with race",0.3,insurance,No,105,57,65,40,25,17,0.6153846153846154,0.575
+"Histogram boosting, with race",0.3,insurance,Yes,2135,615,1241,409,832,206,0.3295729250604351,0.7695749440715883
+"Histogram boosting, with race",0.5,race_ethnicity,Mexican American,124,79,74,54,20,25,0.7297297297297297,0.5
+"Histogram boosting, with race",0.5,race_ethnicity,Non-Hispanic Asian,113,67,69,45,24,22,0.6521739130434783,0.5
+"Histogram boosting, with race",0.5,race_ethnicity,Non-Hispanic Black,360,306,240,202,38,104,0.8416666666666667,0.1333333333333333
+"Histogram boosting, with race",0.5,race_ethnicity,Non-Hispanic White,1294,448,729,273,456,175,0.37448559670781895,0.6902654867256637
+"Histogram boosting, with race",0.5,race_ethnicity,Other / multiracial,142,92,83,59,24,33,0.7108433734939759,0.44067796610169496
+"Histogram boosting, with race",0.5,race_ethnicity,Other Hispanic,208,128,111,72,39,56,0.6486486486486487,0.4226804123711341
+"Histogram boosting, with race",0.5,sex,Female,1188,645,712,410,302,235,0.5758426966292135,0.5063025210084033
+"Histogram boosting, with race",0.5,sex,Male,1053,475,594,295,299,180,0.49663299663299665,0.607843137254902
+"Histogram boosting, with race",0.5,age_group,18–39,171,74,94,54,40,20,0.574468085106383,0.7402597402597403
+"Histogram boosting, with race",0.5,age_group,40–59,587,340,358,206,152,134,0.5754189944134078,0.41484716157205237
+"Histogram boosting, with race",0.5,age_group,60+,1483,706,854,445,409,261,0.5210772833723654,0.5850556438791733
+"Histogram boosting, with race",0.5,insurance,No,105,72,65,48,17,24,0.7384615384615385,0.4
+"Histogram boosting, with race",0.5,insurance,Yes,2135,1048,1241,657,584,391,0.5294117647058824,0.5626398210290828
+"Histogram boosting, with race + waist",0.2,race_ethnicity,Mexican American,124,31,74,22,52,9,0.2972972972972973,0.8200000000000001
+"Histogram boosting, with race + waist",0.2,race_ethnicity,Non-Hispanic Asian,113,32,69,23,46,9,0.3333333333333333,0.7954545454545454
+"Histogram boosting, with race + waist",0.2,race_ethnicity,Non-Hispanic Black,360,154,240,109,131,45,0.45416666666666666,0.625
+"Histogram boosting, with race + waist",0.2,race_ethnicity,Non-Hispanic White,1294,147,729,102,627,45,0.13991769547325103,0.9203539823008849
+"Histogram boosting, with race + waist",0.2,race_ethnicity,Other / multiracial,142,34,83,25,58,9,0.30120481927710846,0.847457627118644
+"Histogram boosting, with race + waist",0.2,race_ethnicity,Other Hispanic,208,50,111,31,80,19,0.27927927927927926,0.8041237113402062
+"Histogram boosting, with race + waist",0.2,sex,Female,1188,260,712,186,526,74,0.2612359550561798,0.8445378151260504
+"Histogram boosting, with race + waist",0.2,sex,Male,1053,188,594,126,468,62,0.21212121212121213,0.8649237472766884
+"Histogram boosting, with race + waist",0.2,age_group,18–39,171,33,94,28,66,5,0.2978723404255319,0.935064935064935
+"Histogram boosting, with race + waist",0.2,age_group,40–59,587,141,358,91,267,50,0.2541899441340782,0.7816593886462881
+"Histogram boosting, with race + waist",0.2,age_group,60+,1483,274,854,193,661,81,0.2259953161592506,0.8712241653418125
+"Histogram boosting, with race + waist",0.2,insurance,No,105,35,65,24,41,11,0.36923076923076925,0.725
+"Histogram boosting, with race + waist",0.2,insurance,Yes,2135,413,1241,288,953,125,0.23207091055600323,0.860178970917226
+"Histogram boosting, with race + waist",0.3,race_ethnicity,Mexican American,124,43,74,32,42,11,0.43243243243243246,0.78
+"Histogram boosting, with race + waist",0.3,race_ethnicity,Non-Hispanic Asian,113,47,69,34,35,13,0.4927536231884058,0.7045454545454546
+"Histogram boosting, with race + waist",0.3,race_ethnicity,Non-Hispanic Black,360,225,240,152,88,73,0.6333333333333333,0.3916666666666667
+"Histogram boosting, with race + waist",0.3,race_ethnicity,Non-Hispanic White,1294,226,729,151,578,75,0.20713305898491083,0.8672566371681416
+"Histogram boosting, with race + waist",0.3,race_ethnicity,Other / multiracial,142,49,83,33,50,16,0.39759036144578314,0.728813559322034
+"Histogram boosting, with race + waist",0.3,race_ethnicity,Other Hispanic,208,82,111,52,59,30,0.46846846846846846,0.6907216494845361
+"Histogram boosting, with race + waist",0.3,sex,Female,1188,389,712,270,442,119,0.3792134831460674,0.75
+"Histogram boosting, with race + waist",0.3,sex,Male,1053,283,594,184,410,99,0.30976430976430974,0.7843137254901961
+"Histogram boosting, with race + waist",0.3,age_group,18–39,171,44,94,35,59,9,0.3723404255319149,0.8831168831168831
+"Histogram boosting, with race + waist",0.3,age_group,40–59,587,217,358,143,215,74,0.3994413407821229,0.6768558951965066
+"Histogram boosting, with race + waist",0.3,age_group,60+,1483,411,854,276,578,135,0.3231850117096019,0.7853736089030207
+"Histogram boosting, with race + waist",0.3,insurance,No,105,46,65,32,33,14,0.49230769230769234,0.65
+"Histogram boosting, with race + waist",0.3,insurance,Yes,2135,626,1241,422,819,204,0.34004834810636586,0.7718120805369127
+"Histogram boosting, with race + waist",0.5,race_ethnicity,Mexican American,124,72,74,46,28,26,0.6216216216216216,0.48
+"Histogram boosting, with race + waist",0.5,race_ethnicity,Non-Hispanic Asian,113,72,69,47,22,25,0.6811594202898551,0.43181818181818177
+"Histogram boosting, with race + waist",0.5,race_ethnicity,Non-Hispanic Black,360,302,240,201,39,101,0.8375,0.15833333333333333
+"Histogram boosting, with race + waist",0.5,race_ethnicity,Non-Hispanic White,1294,450,729,281,448,169,0.38545953360768176,0.7008849557522123
+"Histogram boosting, with race + waist",0.5,race_ethnicity,Other / multiracial,142,85,83,57,26,28,0.6867469879518072,0.5254237288135593
+"Histogram boosting, with race + waist",0.5,race_ethnicity,Other Hispanic,208,139,111,82,29,57,0.7387387387387387,0.41237113402061853
+"Histogram boosting, with race + waist",0.5,sex,Female,1188,631,712,412,300,219,0.5786516853932584,0.5399159663865547
+"Histogram boosting, with race + waist",0.5,sex,Male,1053,489,594,302,292,187,0.5084175084175084,0.5925925925925926
+"Histogram boosting, with race + waist",0.5,age_group,18–39,171,73,94,54,40,19,0.574468085106383,0.7532467532467533
+"Histogram boosting, with race + waist",0.5,age_group,40–59,587,349,358,218,140,131,0.6089385474860335,0.4279475982532751
+"Histogram boosting, with race + waist",0.5,age_group,60+,1483,698,854,442,412,256,0.5175644028103045,0.5930047694753577
+"Histogram boosting, with race + waist",0.5,insurance,No,105,72,65,47,18,25,0.7230769230769231,0.375
+"Histogram boosting, with race + waist",0.5,insurance,Yes,2135,1047,1241,667,574,380,0.5374697824335214,0.5749440715883669
+"Histogram boosting, without race",0.2,race_ethnicity,Mexican American,124,32,74,23,51,9,0.3108108108108108,0.8200000000000001
+"Histogram boosting, without race",0.2,race_ethnicity,Non-Hispanic Asian,113,28,69,23,46,5,0.3333333333333333,0.8863636363636364
+"Histogram boosting, without race",0.2,race_ethnicity,Non-Hispanic Black,360,75,240,48,192,27,0.2,0.775
+"Histogram boosting, without race",0.2,race_ethnicity,Non-Hispanic White,1294,229,729,141,588,88,0.1934156378600823,0.8442477876106195
+"Histogram boosting, without race",0.2,race_ethnicity,Other / multiracial,142,29,83,18,65,11,0.21686746987951808,0.8135593220338984
+"Histogram boosting, without race",0.2,race_ethnicity,Other Hispanic,208,55,111,34,77,21,0.3063063063063063,0.7835051546391752
+"Histogram boosting, without race",0.2,sex,Female,1188,284,712,187,525,97,0.26264044943820225,0.796218487394958
+"Histogram boosting, without race",0.2,sex,Male,1053,164,594,100,494,64,0.16835016835016836,0.8605664488017429
+"Histogram boosting, without race",0.2,age_group,18–39,171,29,94,21,73,8,0.22340425531914893,0.8961038961038961
+"Histogram boosting, without race",0.2,age_group,40–59,587,148,358,86,272,62,0.24022346368715083,0.7292576419213974
+"Histogram boosting, without race",0.2,age_group,60+,1483,271,854,180,674,91,0.2107728337236534,0.8553259141494436
+"Histogram boosting, without race",0.2,insurance,No,105,41,65,28,37,13,0.4307692307692308,0.675
+"Histogram boosting, without race",0.2,insurance,Yes,2135,407,1241,259,982,148,0.20870265914585012,0.8344519015659955
+"Histogram boosting, without race",0.3,race_ethnicity,Mexican American,124,47,74,34,40,13,0.4594594594594595,0.74
+"Histogram boosting, without race",0.3,race_ethnicity,Non-Hispanic Asian,113,38,69,29,40,9,0.42028985507246375,0.7954545454545454
+"Histogram boosting, without race",0.3,race_ethnicity,Non-Hispanic Black,360,116,240,73,167,43,0.30416666666666664,0.6416666666666666
+"Histogram boosting, without race",0.3,race_ethnicity,Non-Hispanic White,1294,351,729,210,519,141,0.2880658436213992,0.7504424778761062
+"Histogram boosting, without race",0.3,race_ethnicity,Other / multiracial,142,40,83,27,56,13,0.3253012048192771,0.7796610169491526
+"Histogram boosting, without race",0.3,race_ethnicity,Other Hispanic,208,80,111,47,64,33,0.42342342342342343,0.6597938144329897
+"Histogram boosting, without race",0.3,sex,Female,1188,410,712,262,450,148,0.36797752808988765,0.6890756302521008
+"Histogram boosting, without race",0.3,sex,Male,1053,262,594,158,436,104,0.265993265993266,0.7734204793028323
+"Histogram boosting, without race",0.3,age_group,18–39,171,40,94,30,64,10,0.3191489361702128,0.8701298701298701
+"Histogram boosting, without race",0.3,age_group,40–59,587,224,358,127,231,97,0.3547486033519553,0.5764192139737991
+"Histogram boosting, without race",0.3,age_group,60+,1483,408,854,263,591,145,0.3079625292740047,0.7694753577106519
+"Histogram boosting, without race",0.3,insurance,No,105,54,65,37,28,17,0.5692307692307692,0.575
+"Histogram boosting, without race",0.3,insurance,Yes,2135,618,1241,383,858,235,0.30862207896857374,0.7371364653243848
+"Histogram boosting, without race",0.5,race_ethnicity,Mexican American,124,69,74,49,25,20,0.6621621621621622,0.6
+"Histogram boosting, without race",0.5,race_ethnicity,Non-Hispanic Asian,113,58,69,39,30,19,0.5652173913043478,0.5681818181818181
+"Histogram boosting, without race",0.5,race_ethnicity,Non-Hispanic Black,360,191,240,124,116,67,0.5166666666666667,0.44166666666666665
+"Histogram boosting, without race",0.5,race_ethnicity,Non-Hispanic White,1294,611,729,362,367,249,0.49657064471879286,0.55929203539823
+"Histogram boosting, without race",0.5,race_ethnicity,Other / multiracial,142,76,83,49,34,27,0.5903614457831325,0.5423728813559322
+"Histogram boosting, without race",0.5,race_ethnicity,Other Hispanic,208,115,111,68,43,47,0.6126126126126126,0.5154639175257731
+"Histogram boosting, without race",0.5,sex,Female,1188,636,712,400,312,236,0.5617977528089888,0.5042016806722689
+"Histogram boosting, without race",0.5,sex,Male,1053,484,594,291,303,193,0.4898989898989899,0.579520697167756
+"Histogram boosting, without race",0.5,age_group,18–39,171,66,94,49,45,17,0.5212765957446809,0.7792207792207793
+"Histogram boosting, without race",0.5,age_group,40–59,587,352,358,208,150,144,0.5810055865921788,0.37117903930131
+"Histogram boosting, without race",0.5,age_group,60+,1483,702,854,434,420,268,0.5081967213114754,0.5739268680445151
+"Histogram boosting, without race",0.5,insurance,No,105,67,65,46,19,21,0.7076923076923077,0.475
+"Histogram boosting, without race",0.5,insurance,Yes,2135,1053,1241,645,596,408,0.5197421434327155,0.5436241610738255
+"Histogram boosting, without race + waist",0.2,race_ethnicity,Mexican American,124,29,74,19,55,10,0.25675675675675674,0.8
+"Histogram boosting, without race + waist",0.2,race_ethnicity,Non-Hispanic Asian,113,26,69,19,50,7,0.2753623188405797,0.8409090909090909
+"Histogram boosting, without race + waist",0.2,race_ethnicity,Non-Hispanic Black,360,83,240,55,185,28,0.22916666666666666,0.7666666666666666
+"Histogram boosting, without race + waist",0.2,race_ethnicity,Non-Hispanic White,1294,224,729,139,590,85,0.1906721536351166,0.8495575221238938
+"Histogram boosting, without race + waist",0.2,race_ethnicity,Other / multiracial,142,33,83,24,59,9,0.2891566265060241,0.847457627118644
+"Histogram boosting, without race + waist",0.2,race_ethnicity,Other Hispanic,208,53,111,34,77,19,0.3063063063063063,0.8041237113402062
+"Histogram boosting, without race + waist",0.2,sex,Female,1188,266,712,176,536,90,0.24719101123595505,0.8109243697478992
+"Histogram boosting, without race + waist",0.2,sex,Male,1053,182,594,114,480,68,0.1919191919191919,0.8518518518518519
+"Histogram boosting, without race + waist",0.2,age_group,18–39,171,35,94,28,66,7,0.2978723404255319,0.9090909090909091
+"Histogram boosting, without race + waist",0.2,age_group,40–59,587,147,358,84,274,63,0.2346368715083799,0.7248908296943232
+"Histogram boosting, without race + waist",0.2,age_group,60+,1483,266,854,178,676,88,0.20843091334894615,0.8600953895071543
+"Histogram boosting, without race + waist",0.2,insurance,No,105,35,65,21,44,14,0.3230769230769231,0.65
+"Histogram boosting, without race + waist",0.2,insurance,Yes,2135,413,1241,269,972,144,0.21676067687348913,0.8389261744966443
+"Histogram boosting, without race + waist",0.3,race_ethnicity,Mexican American,124,46,74,32,42,14,0.43243243243243246,0.72
+"Histogram boosting, without race + waist",0.3,race_ethnicity,Non-Hispanic Asian,113,41,69,28,41,13,0.4057971014492754,0.7045454545454546
+"Histogram boosting, without race + waist",0.3,race_ethnicity,Non-Hispanic Black,360,112,240,79,161,33,0.32916666666666666,0.725
+"Histogram boosting, without race + waist",0.3,race_ethnicity,Non-Hispanic White,1294,351,729,220,509,131,0.3017832647462277,0.768141592920354
+"Histogram boosting, without race + waist",0.3,race_ethnicity,Other / multiracial,142,45,83,30,53,15,0.3614457831325301,0.7457627118644068
+"Histogram boosting, without race + waist",0.3,race_ethnicity,Other Hispanic,208,77,111,43,68,34,0.38738738738738737,0.6494845360824743
+"Histogram boosting, without race + waist",0.3,sex,Female,1188,385,712,254,458,131,0.35674157303370785,0.7247899159663865
+"Histogram boosting, without race + waist",0.3,sex,Male,1053,287,594,178,416,109,0.2996632996632997,0.7625272331154684
+"Histogram boosting, without race + waist",0.3,age_group,18–39,171,44,94,36,58,8,0.3829787234042553,0.8961038961038961
+"Histogram boosting, without race + waist",0.3,age_group,40–59,587,227,358,136,222,91,0.37988826815642457,0.6026200873362446
+"Histogram boosting, without race + waist",0.3,age_group,60+,1483,401,854,260,594,141,0.3044496487119438,0.7758346581875993
+"Histogram boosting, without race + waist",0.3,insurance,No,105,52,65,34,31,18,0.5230769230769231,0.55
+"Histogram boosting, without race + waist",0.3,insurance,Yes,2135,620,1241,398,843,222,0.32070910556003224,0.7516778523489933
+"Histogram boosting, without race + waist",0.5,race_ethnicity,Mexican American,124,69,74,48,26,21,0.6486486486486487,0.5800000000000001
+"Histogram boosting, without race + waist",0.5,race_ethnicity,Non-Hispanic Asian,113,61,69,42,27,19,0.6086956521739131,0.5681818181818181
+"Histogram boosting, without race + waist",0.5,race_ethnicity,Non-Hispanic Black,360,190,240,127,113,63,0.5291666666666667,0.475
+"Histogram boosting, without race + waist",0.5,race_ethnicity,Non-Hispanic White,1294,602,729,356,373,246,0.4883401920438957,0.5646017699115045
+"Histogram boosting, without race + waist",0.5,race_ethnicity,Other / multiracial,142,71,83,46,37,25,0.5542168674698795,0.576271186440678
+"Histogram boosting, without race + waist",0.5,race_ethnicity,Other Hispanic,208,127,111,73,38,54,0.6576576576576577,0.44329896907216493
+"Histogram boosting, without race + waist",0.5,sex,Female,1188,634,712,393,319,241,0.5519662921348315,0.49369747899159666
+"Histogram boosting, without race + waist",0.5,sex,Male,1053,486,594,299,295,187,0.5033670033670034,0.5925925925925926
+"Histogram boosting, without race + waist",0.5,age_group,18–39,171,64,94,48,46,16,0.5106382978723404,0.7922077922077921
+"Histogram boosting, without race + waist",0.5,age_group,40–59,587,365,358,222,136,143,0.6201117318435754,0.37554585152838427
+"Histogram boosting, without race + waist",0.5,age_group,60+,1483,691,854,422,432,269,0.49414519906323184,0.5723370429252782
+"Histogram boosting, without race + waist",0.5,insurance,No,105,72,65,49,16,23,0.7538461538461538,0.42500000000000004
+"Histogram boosting, without race + waist",0.5,insurance,Yes,2135,1048,1241,643,598,405,0.5181305398871877,0.5469798657718121
