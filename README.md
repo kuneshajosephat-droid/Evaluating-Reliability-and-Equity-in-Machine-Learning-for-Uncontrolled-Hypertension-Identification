@@ -39,13 +39,14 @@ At the 30% workload, each model selected 672 of the 2,241 participants in the la
 
 These exploratory results describe the unweighted study sample under hypothetical screening capacity limits.
 
-Outputs
+## Outputs
 - earlier_cross_validation.csv — Model settings tested and selected on the earlier cycle.
 - later_workload.csv — Checks, detected cases, missed cases, and false alerts at each workload.
 - later_subgroups.csv — Detection results by subgroup in the later cycle.
 - waist_missingness.csv — Missing waist circumference measurements by cycle.
 - workload_curves.csv — Values used to create the workload figure.
 - workload.png — Overall detection and the lowest sensitivity across race and ethnicity groups at different workloads.
-Code demo
+
+## Code demo
 
 The demo shows workload.py running in VS Code. It covers CDC data loading, preprocessing, model training, and evaluation on the later NHANES cycle. It also shows the generated workload.png figure and explains the results at the 30% workload.
