@@ -1,5 +1,4 @@
 # Evaluating Reliability and Equity in Machine Learning for Uncontrolled Hypertension Identification
-# NHANES 
 This project compares six statistical and machine-learning models for identifying uncontrolled hypertension among adults with a previous diagnosis, using NHANES health and demographic data without blood-pressure readings as predictors.
 
 Models were developed using 2,980 participants from NHANES 2017-March 2020 and evaluated on a separate August 2021-August 2023 cohort of 2,241 participants.
