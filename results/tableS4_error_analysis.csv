@@ -1,0 +1,7 @@
+Model,False_negatives,Uncontrolled,False_negative_rate
+Logistic Regression,879,1306,0.673
+Random Forest,913,1306,0.699
+XGBoost,686,1306,0.525
+LightGBM,578,1306,0.443
+TabNet,540,1306,0.413
+TabPFN,723,1306,0.554

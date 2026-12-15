@@ -1,0 +1,16 @@
+Model,Metric,Difference (95% CI),Holm-adjusted p
+Random Forest,AUROC,0.022 (0.004 to 0.040),0.060
+Random Forest,AUPRC,0.016 (-0.003 to 0.034),0.264
+Random Forest,Brier,-0.002 (-0.005 to -0.000),0.032
+XGBoost,AUROC,0.006 (-0.019 to 0.033),1.000
+XGBoost,AUPRC,0.002 (-0.021 to 0.028),1.000
+XGBoost,Brier,0.010 (0.004 to 0.016),<0.001
+LightGBM,AUROC,0.005 (-0.019 to 0.031),1.000
+LightGBM,AUPRC,0.006 (-0.018 to 0.031),1.000
+LightGBM,Brier,0.007 (0.002 to 0.012),0.032
+TabNet,AUROC,-0.031 (-0.058 to -0.002),0.114
+TabNet,AUPRC,-0.033 (-0.057 to -0.007),0.052
+TabNet,Brier,0.025 (0.018 to 0.031),<0.001
+TabPFN,AUROC,0.042 (0.024 to 0.061),<0.001
+TabPFN,AUPRC,0.031 (0.012 to 0.050),0.020
+TabPFN,Brier,-0.005 (-0.008 to -0.002),<0.001

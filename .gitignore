@@ -1,0 +1,42 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local settings
+.vscode/
+.idea/
+
+# Credentials
+.env
+.env.*
+*.key
+*.pem
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*~
+*_backup.csv
+*_check.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Original NHANES data files
+data/
+*.xpt
+*.XPT
+# Regenerable participant-level data
+results/cohort_*.csv
+results/development_splits.csv
+results/participant_splits.csv
+results/test_predictions.csv
+results/ablation_predictions.csv

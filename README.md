@@ -1,52 +1,122 @@
-
 # Evaluating Reliability and Equity in Machine Learning for Uncontrolled Hypertension Identification
+# NHANES 
+This project compares six statistical and machine-learning models for identifying uncontrolled hypertension among adults with a previous diagnosis, using NHANES health and demographic data without blood-pressure readings as predictors.
 
-## Research question
+Models were developed using 2,980 participants from NHANES 2017-March 2020 and evaluated on a separate August 2021-August 2023 cohort of 2,241 participants.
 
-Among adults who report a prior hypertension diagnosis, how well can machine learning identify current uncontrolled blood pressure using health and demographic information available without a blood pressure reading? How does detection vary across patient groups and in a later NHANES cycle?
+Models
+Logistic Regression
+Random Forest
+XGBoost
+LightGBM
+TabNet
+TabPFN
+Predictors
+The primary predictors are age, BMI, income-to-poverty ratio, sex, race/ethnicity, diabetes, smoking, insurance status, antihypertensive medication use, and usual source of care.
 
-## Data
+Two secondary analyses examine:
 
-This project uses two public releases of the CDC’s National Health and Nutrition Examination Survey (NHANES).
-- 2017–March 2020. Used for training and model selection. The study included 2,980 eligible adults. CDC data release
-- August 2021–August 2023. Used for later-cycle evaluation. The study included 2,241 eligible adults. CDC data release
-The study includes adults aged 18 or older who report a prior hypertension diagnosis and have usable systolic and diastolic measurements. Blood pressure is classified as uncontrolled if mean systolic blood pressure is at least 130 mm Hg or mean diastolic blood pressure is at least 80 mm Hg. The readings are used only to define the outcome.
+Adding waist circumference.
+Removing race/ethnicity.
+Study design
+The study included adults aged 18 years or older who completed the NHANES examination and reported a previous hypertension diagnosis (BPQ020 = 1).
 
-## Setup and run
+Uncontrolled hypertension was defined as mean systolic blood pressure ≥130 mmHg or mean diastolic blood pressure ≥80 mmHg, calculated from up to three valid readings. Participants without valid systolic or diastolic measurements were excluded.
 
-Use Python 3.11 or 3.12. In VS Code, open the folder containing workload.py, run.py, and requirements.txt. Open a PowerShell terminal and run these two commands.
+The development cohort was split by participant identifier (SEQN) into 2,235 training and 745 validation participants, with no overlap.
 
-python -m pip install -r requirements.txt
-python -u workload.py
+Preprocessing was fitted on training data only. Hyperparameters were selected using validation AUROC, and operating thresholds were selected using Youden's J statistic.
 
-The script downloads missing CDC XPT files to the data folder and saves the results in workload_results. If your data folder is one level above the script folder, use this command to reuse it.
+The primary models used thresholds selected during initial development. Modified predictor sets received separate validation-selected thresholds. All thresholds were fixed before evaluation on the later NHANES cohort.
 
-python -u workload.py --data-dir ..\data --output-dir workload_results
+Evaluation
+Performance was assessed using:
 
-## Methods
+AUROC
+AUPRC
+Brier score
+Sensitivity
+Specificity
+Calibration intercept and slope
+Calibration curves
+Development robustness was evaluated across five fixed random seeds. Test uncertainty was estimated using 2,000 participant-level bootstrap resamples.
 
-The run.py script loads the CDC files, joins records by participant ID (SEQN), and builds the study cohorts. The preprocessing pipeline learns how to fill missing values and encode categorical variables from the training portion of each fold. The workload script also checks for participant overlap between the two cycles.
+Models were compared with Logistic Regression using paired bootstrap tests and Holm-adjusted p-values.
 
-The workload.py script compares XGBoost and histogram gradient boosting with a logistic regression baseline. It evaluates each boosted model with and without race and ethnicity as inputs, and with and without waist circumference. Race and ethnicity are used for subgroup evaluation in every model.
+Additional analyses included subgroup performance across age, sex, race/ethnicity, insurance, and medication-use groups, false-negative errors, and secondary predictor analyses.
 
-Model settings are selected using five stratified folds from the earlier NHANES cycle. At each workload of 20%, 30%, and 50%, the selection score gives equal weight to overall sensitivity and the lowest sensitivity across race and ethnicity groups. The scores are averaged across the three workloads. The selected models are then refitted on the full earlier cohort.
+Subgroup performance was reported with bootstrap 95% confidence intervals. Formal between-group significance tests were not performed.
 
-For the later cycle, each model ranks participants by score and selects the same number of people for hypothetical blood pressure checks. The evaluation counts how many uncontrolled cases were detected, how many were missed, and how many selected participants had controlled blood pressure. Subgroup sensitivity is reported for groups with at least 20 uncontrolled cases.
+Main findings
+TabPFN achieved the highest observed test AUROC (0.595) and AUPRC (0.663), and the lowest Brier score (0.237).
 
-## Preliminary results
+Its improvements over Logistic Regression were statistically supported after Holm adjustment. However, overall discrimination remained modest.
 
-At the 30% workload, each model selected 672 of the 2,241 participants in the later cycle. In my local run, histogram gradient boosting with waist circumference and race and ethnicity as inputs identified 454 of the 1,306 uncontrolled cases. Logistic regression identified 424 with the same number of checks. Histogram gradient boosting found 30 additional cases and still missed 852. XGBoost with waist circumference and without race and ethnicity as inputs identified 441 cases.
+Sensitivity, specificity, and false-negative rates varied across models. Subgroup results also showed differences in detection across patient groups, particularly at fixed operating thresholds.
 
-These exploratory results describe the unweighted study sample under hypothetical screening capacity limits.
+These findings do not establish the causes of subgroup differences or demonstrate algorithmic fairness.
 
-## Outputs
-- earlier_cross_validation.csv — Model settings tested and selected on the earlier cycle.
-- later_workload.csv — Checks, detected cases, missed cases, and false alerts at each workload.
-- later_subgroups.csv — Detection results by subgroup in the later cycle.
-- waist_missingness.csv — Missing waist circumference measurements by cycle.
-- workload_curves.csv — Values used to create the workload figure.
-- workload.png — Overall detection and the lowest sensitivity across race and ethnicity groups at different workloads.
+Reproducibility
+Primary random seed: 6670
 
-## Code demo
+Five robustness seeds: 6670, 242851, 427072, 334875, 712894
 
-The demo shows workload.py running in VS Code. It covers CDC data loading, preprocessing, model training, and evaluation on the later NHANES cycle. It also shows the generated workload.png figure and explains the results at the 30% workload.
+The Python dependencies and package versions used for the analysis are listed in requirements.txt.
+
+The analysis uses fixed participant splits, training-only preprocessing, validation-based model selection, and a separate later-cycle test cohort.
+
+Run order
+Run the following scripts from the publication directory:
+
+dataset.py
+clean_data.py
+train_models.py
+development_robustness.py
+evaluate_test.py
+statistical_model_comparison.py
+subgroup_analysis.py
+error_analysis.py
+ablation_analysis.py
+cohort_table.py
+calibration_curves.py
+performance_figure.py
+publication_tables.py
+Additional checks:
+
+verify_data.py inspects selected variables in the original NHANES XPT files.
+check_distributions.py summarises the distributions of continuous cohort characteristics.
+Outputs
+Generated outputs are stored in the results directory.
+
+Main manuscript tables:
+
+table1_cohort_characteristics.csv
+table2_test_performance.csv
+table3_model_comparison.csv
+Figures:
+
+test_performance.png
+test_performance.pdf
+calibration_curves.png
+calibration_curves.pdf
+Supplementary tables:
+
+tableS1_development_robustness.csv
+tableS2_predictor_analysis.csv
+tableS3_subgroup_performance.csv
+tableS4_error_analysis.csv
+Additional outputs include model predictions, calibration points, cohort summaries, statistical comparisons, and predictor-analysis results.
+
+Data source
+This study uses public-use data from the National Health and Nutrition Examination Survey (NHANES), provided by the CDC National Center for Health Statistics.
+
+The development cohort uses NHANES 2017-March 2020 prepandemic files, and the later-cycle test cohort uses August 2021-August 2023 data.
+
+Original datasets and documentation are available from the CDC/NCHS NHANES website.
+
+NHANES examination weights and survey-design variables were retained during cohort construction but were not used in model development or evaluation. The reported performance estimates describe the analytical cohorts and should not be interpreted as nationally representative.
+
+Intended use
+This study evaluates predictive reliability, later-cycle performance, and differences in detection across patient groups.
+
+The models are research models and have not been validated for clinical deployment. They should not replace blood-pressure measurement or clinical judgement.

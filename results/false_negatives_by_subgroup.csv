@@ -1,0 +1,94 @@
+Model,Subgroup,Level,False_negatives
+Logistic Regression,age_group,65+,398
+Logistic Regression,age_group,45-64,356
+Logistic Regression,age_group,18-44,125
+Logistic Regression,sex,Female,470
+Logistic Regression,sex,Male,409
+Logistic Regression,race_ethnicity,Non-Hispanic White,666
+Logistic Regression,race_ethnicity,Other Hispanic,66
+Logistic Regression,race_ethnicity,Mexican American,40
+Logistic Regression,race_ethnicity,Other or multiracial,40
+Logistic Regression,race_ethnicity,Non-Hispanic Asian,34
+Logistic Regression,race_ethnicity,Non-Hispanic Black,33
+Logistic Regression,insurance,Yes,851
+Logistic Regression,insurance,No,28
+Logistic Regression,medication,Yes,733
+Logistic Regression,medication,No,145
+Logistic Regression,medication,,1
+Random Forest,age_group,65+,428
+Random Forest,age_group,45-64,383
+Random Forest,age_group,18-44,102
+Random Forest,sex,Female,484
+Random Forest,sex,Male,429
+Random Forest,race_ethnicity,Non-Hispanic White,644
+Random Forest,race_ethnicity,Other Hispanic,73
+Random Forest,race_ethnicity,Other or multiracial,53
+Random Forest,race_ethnicity,Non-Hispanic Black,53
+Random Forest,race_ethnicity,Mexican American,52
+Random Forest,race_ethnicity,Non-Hispanic Asian,38
+Random Forest,insurance,Yes,875
+Random Forest,insurance,No,38
+Random Forest,medication,Yes,756
+Random Forest,medication,No,156
+Random Forest,medication,,1
+XGBoost,age_group,65+,311
+XGBoost,age_group,45-64,300
+XGBoost,age_group,18-44,75
+XGBoost,sex,Female,359
+XGBoost,sex,Male,327
+XGBoost,race_ethnicity,Non-Hispanic White,455
+XGBoost,race_ethnicity,Non-Hispanic Black,75
+XGBoost,race_ethnicity,Other Hispanic,49
+XGBoost,race_ethnicity,Other or multiracial,42
+XGBoost,race_ethnicity,Mexican American,38
+XGBoost,race_ethnicity,Non-Hispanic Asian,27
+XGBoost,insurance,Yes,660
+XGBoost,insurance,No,26
+XGBoost,medication,Yes,599
+XGBoost,medication,No,87
+LightGBM,age_group,65+,265
+LightGBM,age_group,45-64,249
+LightGBM,age_group,18-44,64
+LightGBM,sex,Female,313
+LightGBM,sex,Male,265
+LightGBM,race_ethnicity,Non-Hispanic White,393
+LightGBM,race_ethnicity,Non-Hispanic Black,62
+LightGBM,race_ethnicity,Other Hispanic,43
+LightGBM,race_ethnicity,Other or multiracial,33
+LightGBM,race_ethnicity,Mexican American,28
+LightGBM,race_ethnicity,Non-Hispanic Asian,19
+LightGBM,insurance,Yes,556
+LightGBM,insurance,No,22
+LightGBM,medication,Yes,508
+LightGBM,medication,No,70
+TabNet,age_group,45-64,260
+TabNet,age_group,65+,230
+TabNet,age_group,18-44,50
+TabNet,sex,Female,321
+TabNet,sex,Male,219
+TabNet,race_ethnicity,Non-Hispanic White,382
+TabNet,race_ethnicity,Non-Hispanic Black,71
+TabNet,race_ethnicity,Other Hispanic,38
+TabNet,race_ethnicity,Mexican American,22
+TabNet,race_ethnicity,Non-Hispanic Asian,14
+TabNet,race_ethnicity,Other or multiracial,13
+TabNet,insurance,Yes,521
+TabNet,insurance,No,19
+TabNet,medication,Yes,470
+TabNet,medication,No,69
+TabNet,medication,,1
+TabPFN,age_group,45-64,325
+TabPFN,age_group,65+,313
+TabPFN,age_group,18-44,85
+TabPFN,sex,Female,385
+TabPFN,sex,Male,338
+TabPFN,race_ethnicity,Non-Hispanic White,532
+TabPFN,race_ethnicity,Other Hispanic,65
+TabPFN,race_ethnicity,Other or multiracial,39
+TabPFN,race_ethnicity,Mexican American,36
+TabPFN,race_ethnicity,Non-Hispanic Asian,32
+TabPFN,race_ethnicity,Non-Hispanic Black,19
+TabPFN,insurance,Yes,694
+TabPFN,insurance,No,29
+TabPFN,medication,Yes,636
+TabPFN,medication,No,87

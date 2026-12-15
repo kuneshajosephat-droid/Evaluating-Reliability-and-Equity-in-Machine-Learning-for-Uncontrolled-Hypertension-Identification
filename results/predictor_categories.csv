@@ -1,0 +1,47 @@
+cycle,variable,category,count
+2017-2020,sex,Male,1493
+2017-2020,sex,Female,1487
+2017-2020,race_ethnicity,Non-Hispanic White,1093
+2017-2020,race_ethnicity,Non-Hispanic Black,998
+2017-2020,race_ethnicity,Other Hispanic,271
+2017-2020,race_ethnicity,Non-Hispanic Asian,262
+2017-2020,race_ethnicity,Mexican American,218
+2017-2020,race_ethnicity,Other or multiracial,138
+2017-2020,diabetes,No,2032
+2017-2020,diabetes,Yes,822
+2017-2020,diabetes,Borderline,126
+2017-2020,smoking,Never,1534
+2017-2020,smoking,Former,896
+2017-2020,smoking,Current,547
+2017-2020,smoking,,3
+2017-2020,insurance,Yes,2679
+2017-2020,insurance,No,298
+2017-2020,insurance,,3
+2017-2020,medication,Yes,2313
+2017-2020,medication,No,664
+2017-2020,medication,,3
+2017-2020,usual_care,Yes,2781
+2017-2020,usual_care,No,199
+2021-2023,sex,Female,1188
+2021-2023,sex,Male,1053
+2021-2023,race_ethnicity,Non-Hispanic White,1294
+2021-2023,race_ethnicity,Non-Hispanic Black,360
+2021-2023,race_ethnicity,Other Hispanic,208
+2021-2023,race_ethnicity,Other or multiracial,142
+2021-2023,race_ethnicity,Mexican American,124
+2021-2023,race_ethnicity,Non-Hispanic Asian,113
+2021-2023,diabetes,No,1509
+2021-2023,diabetes,Yes,604
+2021-2023,diabetes,Borderline,128
+2021-2023,smoking,Never,1153
+2021-2023,smoking,Former,730
+2021-2023,smoking,Current,355
+2021-2023,smoking,,3
+2021-2023,insurance,Yes,2135
+2021-2023,insurance,No,105
+2021-2023,insurance,,1
+2021-2023,medication,Yes,1853
+2021-2023,medication,No,385
+2021-2023,medication,,3
+2021-2023,usual_care,Yes,2134
+2021-2023,usual_care,No,107
