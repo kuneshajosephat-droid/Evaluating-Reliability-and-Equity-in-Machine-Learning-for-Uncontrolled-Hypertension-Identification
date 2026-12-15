@@ -3,7 +3,7 @@ This project compares six statistical and machine-learning models for identifyin
 
 Models were developed using 2,980 participants from NHANES 2017-March 2020 and evaluated on a separate August 2021-August 2023 cohort of 2,241 participants.
 
-Models
+# Models
 Logistic Regression
 Random Forest
 XGBoost
@@ -28,7 +28,7 @@ Preprocessing was fitted on training data only. Hyperparameters were selected us
 
 The primary models used thresholds selected during initial development. Modified predictor sets received separate validation-selected thresholds. All thresholds were fixed before evaluation on the later NHANES cohort.
 
-Evaluation
+# Evaluation
 Performance was assessed using:
 
 AUROC
@@ -38,6 +38,7 @@ Sensitivity
 Specificity
 Calibration intercept and slope
 Calibration curves
+
 Development robustness was evaluated across five fixed random seeds. Test uncertainty was estimated using 2,000 participant-level bootstrap resamples.
 
 Models were compared with Logistic Regression using paired bootstrap tests and Holm-adjusted p-values.
@@ -46,7 +47,7 @@ Additional analyses included subgroup performance across age, sex, race/ethnicit
 
 Subgroup performance was reported with bootstrap 95% confidence intervals. Formal between-group significance tests were not performed.
 
-Main findings
+# Main findings
 TabPFN achieved the highest observed test AUROC (0.595) and AUPRC (0.663), and the lowest Brier score (0.237).
 
 Its improvements over Logistic Regression were statistically supported after Holm adjustment. However, overall discrimination remained modest.
@@ -55,7 +56,7 @@ Sensitivity, specificity, and false-negative rates varied across models. Subgrou
 
 These findings do not establish the causes of subgroup differences or demonstrate algorithmic fairness.
 
-Reproducibility
+# Reproducibility
 Primary random seed: 6670
 
 Five robustness seeds: 6670, 242851, 427072, 334875, 712894
@@ -64,7 +65,7 @@ The Python dependencies and package versions used for the analysis are listed in
 
 The analysis uses fixed participant splits, training-only preprocessing, validation-based model selection, and a separate later-cycle test cohort.
 
-Run order
+# Run order
 Run the following scripts from the publication directory:
 
 dataset.py
@@ -87,7 +88,7 @@ check_distributions.py summarises the distributions of continuous cohort charact
 Outputs
 Generated outputs are stored in the results directory.
 
-Main manuscript tables:
+# Main manuscript tables:
 
 table1_cohort_characteristics.csv
 table2_test_performance.csv
@@ -106,7 +107,7 @@ tableS3_subgroup_performance.csv
 tableS4_error_analysis.csv
 Additional outputs include model predictions, calibration points, cohort summaries, statistical comparisons, and predictor-analysis results.
 
-Data source
+# Data source
 This study uses public-use data from the National Health and Nutrition Examination Survey (NHANES), provided by the CDC National Center for Health Statistics.
 
 The development cohort uses NHANES 2017-March 2020 prepandemic files, and the later-cycle test cohort uses August 2021-August 2023 data.
@@ -115,7 +116,7 @@ Original datasets and documentation are available from the CDC/NCHS NHANES websi
 
 NHANES examination weights and survey-design variables were retained during cohort construction but were not used in model development or evaluation. The reported performance estimates describe the analytical cohorts and should not be interpreted as nationally representative.
 
-Intended use
+# Intended use
 This study evaluates predictive reliability, later-cycle performance, and differences in detection across patient groups.
 
 The models are research models and have not been validated for clinical deployment. They should not replace blood-pressure measurement or clinical judgement.
